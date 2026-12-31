@@ -2,6 +2,8 @@
 
 For each person write met, not_met or unclear in `labeling_sheet.csv`. Don't open `truth.json` first.
 
+Cloud data warehouses include Snowflake, BigQuery, Redshift, Databricks and Synapse. 'Unclear' means the resume is silent or you'd have to guess.
+
 
 ## A01
 

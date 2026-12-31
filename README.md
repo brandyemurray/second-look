@@ -86,7 +86,7 @@ Design decisions and failure modes: [docs/DESIGN.md](docs/DESIGN.md).
 ```
 secondlook/  privacy, readers, verify, engine (no AI), rules, baseline
 data/        job rules, 40 resumes, the truth, blind labeling sheet
-tests/       118 tests
+tests/       119 tests
 docs/        design, images, case study, LinkedIn draft
 app.py       recruiter and applicant screens (Streamlit)
 evaluate.py  who gets wrongly screened out

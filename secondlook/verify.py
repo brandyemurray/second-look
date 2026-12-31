@@ -7,6 +7,19 @@ from .models import Answer, Check, Finding, Resume, MET, NOT_MET, UNCLEAR
 AS_OF = date(2026, 12, 31)      # fixed so results repeat
 
 
+# Product names mean nothing to a reviewer who hasn't used them, so say what they are.
+GLOSSARY = {
+    "M2": {"snowflake": "Snowflake is a cloud data warehouse.", "bigquery": "BigQuery is Google's cloud data warehouse.",
+           "redshift": "Redshift is Amazon's cloud data warehouse.", "databricks": "Databricks is a cloud data platform that includes a data warehouse.",
+           "synapse": "Synapse is Microsoft's cloud data warehouse."},
+}
+
+
+def explain(req_id: str, quotes: list[str]) -> str:
+    text = " ".join(quotes).lower()
+    return " ".join(note for word, note in GLOSSARY.get(req_id, {}).items() if word in text)
+
+
 def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip(" -•").lower()
 
@@ -58,7 +71,7 @@ def verify(resume: Resume, job: dict, findings: list[Finding], as_of: date = AS_
         elif not good:
             checks.append(Check(rid, UNCLEAR, [], "The reader's quote isn't in the resume, so it doesn't count."))
         else:
-            checks.append(Check(rid, f.status, good, "Shown in the resume." if f.status == MET else "The resume says otherwise."))
+            checks.append(Check(rid, f.status, good, f"Shown in the resume. {explain(rid, good)}".strip() if f.status == MET else "The resume says otherwise."))
     return checks
 
 

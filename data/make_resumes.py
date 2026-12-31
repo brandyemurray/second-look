@@ -101,7 +101,7 @@ def main():
             w = csv.writer(f)
             w.writerow(["id", "M1_3yr_pipelines", "M2_cloud_warehouse", "M3_sql", "notes"])
             w.writerows([r["id"], "", "", "", ""] for r in resumes)
-    md = ["# The 40 fictional resumes, for blind labeling\n\nFor each person write met, not_met or unclear in `labeling_sheet.csv`. Don't open `truth.json` first.\n"]
+    md = ["# The 40 fictional resumes, for blind labeling\n\nFor each person write met, not_met or unclear in `labeling_sheet.csv`. Don't open `truth.json` first.\n\nCloud data warehouses include Snowflake, BigQuery, Redshift, Databricks and Synapse. 'Unclear' means the resume is silent or you'd have to guess.\n"]
     for r in resumes:
         md.append(f"\n## {r['id']}\n\n{r['summary'].replace(r['name'].split()[0], 'This person')}\n")
         for x in r["roles"]:

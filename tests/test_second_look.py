@@ -73,6 +73,11 @@ def test_skills_list_alone_does_not_prove_work_use():
     assert triage(r, JOB, Fake(Finding("M2", MET, ["Snowflake, SQL"]))).check("M2").status == UNCLEAR
 
 
+def test_product_names_are_explained_to_the_reviewer():
+    r = base(); r.roles[0].bullets[1] = "Designed BigQuery tables used by 60 analysts."
+    assert "Google's cloud data warehouse" in triage(r, JOB, READER).check("M2").reason
+
+
 # Years are math
 def test_overlapping_jobs_count_once():
     a, b = Role("a", "x", "2020-01", "2022-01", []), Role("b", "y", "2021-01", "2023-01", [])
