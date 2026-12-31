@@ -68,5 +68,8 @@ if __name__ == "__main__":
     Path("out").mkdir(exist_ok=True)
     (Path("out") / f"results_{a.reader}.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
+    print("\nEach person: pipelines / warehouse / SQL, then the bucket")
+    for i, r in first.items():
+        print(i, " / ".join(r.check(m).status for m in ("M1", "M2", "M3")), "->", r.bucket)
     if a.labels:
         against_labels(first, a.labels)
