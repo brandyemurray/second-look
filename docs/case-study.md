@@ -1,4 +1,3 @@
-<!-- DRAFT. Needs Brandy's OK before it goes on the site. Delete this line and set the date when publishing. -->
 ---
 title: "Second Look: A Missing Word Isn't a Missing Skill"
 kind: build
@@ -75,7 +74,7 @@ The simpler reader handled the same three people better, because it didn't know,
 
 ## Checking it blind
 
-I labeled 15 resumes, 45 answers in all, before seeing any results. The pattern reader agreed with me on 33 and Claude on 39.
+I labeled 15 resumes, 45 answers in all, before seeing the tool's answer for any of them. The pattern reader agreed with me on 33 and Claude on 39.
 
 Claude flatly contradicted me once, on one of those analysts, and I had it right. The other five were cloud warehouse product names that the labeling instructions never defined. A recruiter would hit the same wall, so the tool now explains each product name next to the quote.
 

@@ -29,7 +29,7 @@ A keyword filter treats "your resume doesn't mention it" the same as "you can't 
 
 **Claude understood more, and overreached.** It cut the questions from 20 people to 6. It also credited three data analysts with 3+ years of pipeline work that they don't have. The pattern reader wasn't sure about them, so it asked, and their answers settled it.
 
-**Blind check.** Brandy labeled 15 resumes (45 answers) before seeing any results. The pattern reader agreed with her on 33, and Claude on 39. Claude's one flat contradiction was one of those three analysts, and she was right. The other five were warehouse product names that the labeling instructions hadn't defined.
+**Blind check.** Brandy labeled 15 resumes (45 answers) before seeing the tool's answer for any of them. The pattern reader agreed with her on 33, and Claude on 39. Claude's one flat contradiction was one of those three analysts, and she was right. The other five were warehouse product names that the labeling instructions hadn't defined.
 
 **Read this before quoting the numbers.** The resumes were written for this project, and 12 of them deliberately describe real experience in different words, so the keyword filter was bound to miss them. The simulated applicants always reply honestly. The filter is a simple comparison, not any vendor's product. The Claude numbers are from [one run](docs/results-claude-2026-12-31.txt).
 

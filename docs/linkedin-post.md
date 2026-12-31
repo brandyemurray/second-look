@@ -1,4 +1,4 @@
-DRAFT. Suggested: Tue Jan 5, morning. Attach docs/images/comparison.png.
+DRAFT. Suggested: Mon Jan 4 or Tue Jan 5, morning. Attach docs/images/comparison.png.
 
 ---
 
@@ -19,7 +19,7 @@ So AI only finds the evidence. Plain code picks the bucket. A person puts their 
 
 To be fair to the keyword filter, those 12 resumes were written to use different words. This tests a design, not real-world accuracy.
 
-Write-up: [link]
+Write-up: https://brandyemurray.github.io/2026/12/31/second-look.html
 Code: https://github.com/brandyemurray/second-look
 
 #ResponsibleAI #Hiring #HumanInTheLoop #AI #Python
