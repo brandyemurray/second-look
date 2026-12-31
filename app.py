@@ -123,7 +123,7 @@ if view == "Recruiter":
         a.metric("Plain keyword filter", k["qualified_screened_out"], border=True)
         b2.metric("Second Look", l["qualified_screened_out_first_pass"], border=True)
         st.write(f"The cost is questions. Second Look asked {l['applicants_asked']} of {s['applicants']} applicants for more, {l['questions_sent']} questions in all.")
-        st.caption("Offline reader, 40 fictional resumes written for this project, and applicants who always answer honestly. "
+        st.caption("Pattern reader, 40 fictional resumes written for this project, and applicants who always answer honestly. "
                    "This shows the design working. It doesn't prove accuracy on real resumes.")
 
 else:

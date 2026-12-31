@@ -15,18 +15,23 @@ A keyword filter treats "your resume doesn't mention it" the same as "you can't 
 | Can't tell yet | A must-have is unclear | Applicant gets a specific question |
 | Didn't meet the minimum | Proof that a must-have isn't met | A named person reviews it before it closes |
 
-## First result
+## Results
 
-Of 26 qualified people among 40 fictional applicants:
+40 fictional applicants, 26 of them qualified:
 
-| | Wrongly screened out | Unqualified people let through |
-|---|---|---|
-| Plain keyword filter | 12 | 5 |
-| Second Look (offline reader, after answers) | 0 | 0 |
+| | Qualified people screened out | Unqualified people let through | Applicants asked |
+|---|---|---|---|
+| Plain keyword filter | 12 of 26 | 5 of 14 | 0 |
+| Second Look, pattern reader | 0 of 26 | 0 of 14 | 20 of 40 |
+| Second Look, Claude reader | 0 of 26 | **3 of 14** | 6 of 40 |
 
-The cost: 20 of 40 applicants were asked 28 questions.
+![Comparison](docs/images/comparison.png)
 
-**Read this before quoting those numbers.** The resumes were written for this project, and 12 of them deliberately describe real experience in different words, so the keyword filter was bound to miss them. The simulated applicants always reply, and always tell the truth. The filter is a simple comparison, not any vendor's product. This shows the design does what it's meant to do. It does not show accuracy on real resumes.
+**Claude understood more, and overreached.** It cut the questions from 20 people to 6. It also credited three data analysts with 3+ years of pipeline work that they don't have. The pattern reader wasn't sure about them, so it asked, and their answers settled it.
+
+**Blind check.** Brandy labeled 15 resumes (45 answers) before seeing any results. The pattern reader agreed with her on 33, and Claude on 39. Claude's one flat contradiction was one of those three analysts, and she was right. The other five were warehouse product names that the labeling instructions hadn't defined.
+
+**Read this before quoting the numbers.** The resumes were written for this project, and 12 of them deliberately describe real experience in different words, so the keyword filter was bound to miss them. The simulated applicants always reply honestly. The filter is a simple comparison, not any vendor's product. The Claude numbers are from [one run](docs/results-claude-2026-12-31.txt).
 
 ## How it works
 
@@ -47,7 +52,7 @@ employer's rules ──────────────┐              code
 
 ```bash
 pip install -r requirements.txt
-make all        # resumes -> numbers above -> tests (a few seconds)
+make all        # resumes -> pattern reader numbers -> tests (a few seconds)
 make app        # the app
 ```
 
@@ -58,7 +63,6 @@ export ANTHROPIC_API_KEY=...  # never commit this
 make claude
 ```
 
-The Claude reader has been tested with a stand-in, **not yet with a live API call.**
 
 ## Check the reader against your own judgment
 
@@ -73,8 +77,8 @@ Synthetic data. Every person, resume and company is made up by `data/make_resume
 ## Honest limits
 
 - The results come from resumes written for this project, not real ones.
-- The Claude reader hasn't run live yet.
-- A quote can be real and still not prove the point. The recruiter sees it, but no code catches it.
+- A quote can be real and still not prove the point. That's how the three analysts got through. The recruiter sees the quote, but no code catches it.
+- The Claude reader has been run once, with one model.
 - It hasn't been tested for unequal outcomes across groups. That needs real data.
 - Answers and decisions disappear when the app restarts, and it doesn't read PDF or Word files.
 - Not for real applicants without a legal review.

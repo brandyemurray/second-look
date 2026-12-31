@@ -1,4 +1,4 @@
-<!-- DRAFT. Not on the site yet. Before publishing: add the blind-label agreement and the live Claude reader results, then update every number and the "honest" section. -->
+<!-- DRAFT. Needs Brandy's OK before it goes on the site. Delete this line and set the date when publishing. -->
 ---
 title: "Second Look: A Missing Word Isn't a Missing Skill"
 kind: build
@@ -7,13 +7,13 @@ domain: Fair hiring & responsible AI
 summary: >-
   Hiring triage where nobody gets silently dropped. AI finds the evidence, plain code picks the
   bucket, unclear becomes a question to the applicant, and a named person confirms every "no."
-image: "/img/posts/second-look/results.png"
+image: "/img/posts/second-look/comparison.png"
 hide_hero: true
 tags: [Responsible AI, Hiring, Human in the Loop, Evaluation, Python, Streamlit, Claude]
 facts:
   - A plain keyword filter screened out 12 of 26 qualified fictional applicants; Second Look screened out none
-  - The cost was 28 questions sent to 20 applicants
-  - No application can be closed without a person's name and a reason
+  - Letting Claude read the resumes cut follow-up questions from 20 applicants to 6
+  - Claude also credited three analysts with pipeline work they hadn't done
 repo: "https://github.com/brandyemurray/second-look"
 pipeline_caption: "The numbers from my latest project's test on 40 fictional applicants."
 pipeline:
@@ -58,9 +58,26 @@ Code does the rest. It checks that each quote is really in the resume, adds up t
 
 ## What happened
 
-![Qualified people wrongly screened out](/img/posts/second-look/results.png)
+![Qualified people screened out, unqualified people let through, and applicants asked a question](/img/posts/second-look/comparison.png)
 
-Of 26 qualified applicants, a plain keyword filter lost 12. Second Look lost none. It asked 20 people 28 questions to get there, and that's the real trade: a few minutes of an applicant's time instead of a silent no.
+Of 26 qualified applicants, a plain keyword filter lost 12. Second Look lost none, with either of its two readers. The readers paid for that differently.
+
+- **The pattern reader** only knows a list of words. When it wasn't sure, it asked: 20 of 40 people got a question. Nobody unqualified got through.
+- **Claude** understood the rewording. Only 6 people got a question. But three unqualified people got through.
+
+## What the AI got wrong
+
+All three were data analysts. They'd moved reports onto Snowflake and tuned SQL, but they'd never built a pipeline. Claude credited them with more than three years of pipeline work anyway.
+
+It didn't invent anything. The quote check only passes lines that are really in the resume. **A real quote can still be the wrong proof**, and no code of mine catches that yet.
+
+The simpler reader handled the same three people better, because it didn't know, and said so. My next step is to use both: when Claude says yes and the pattern reader isn't sure, ask the applicant.
+
+## Checking it blind
+
+I labeled 15 resumes, 45 answers in all, before seeing any results. The pattern reader agreed with me on 33 and Claude on 39.
+
+Claude flatly contradicted me once, on one of those analysts, and I had it right. The other five were cloud warehouse product names that the labeling instructions never defined. A recruiter would hit the same wall, so the tool now explains each product name next to the quote.
 
 ## The bug that proved the point
 
@@ -75,8 +92,8 @@ Type "recent grad preferred" and the tool warns that it can screen people out by
 - Twelve resumes were written to use different words on purpose, so the keyword filter was bound to miss them. This shows the design works, not that it's accurate on real resumes.
 - The keyword filter is a simple comparison, not any vendor's product.
 - The simulated applicants always answer, and always tell the truth.
+- The Claude numbers come from one run of one model.
 - It hasn't been tested for unequal outcomes across groups, which needs real data.
-- The results use the pattern-matching reader. [Add the Claude reader and blind-label results here.]
 
 ## Built with
 

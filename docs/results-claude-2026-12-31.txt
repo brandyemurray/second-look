@@ -1,0 +1,48 @@
+One run of `make claude`, claude-haiku-5-5, Dec 31, 2026. A new run may differ.
+
+Qualified (26): screened out on first pass 0, asked a question 1, screened out after answers 0
+Unqualified (14): let through after answers 3 (A12, A28, A38; all in Good match)
+Applicants asked 6, questions sent 6
+First pass: 16 top, 12 good, 6 can't tell, 6 below. After answers: 16 top, 13 good, 0 can't tell, 11 below.
+
+Pipelines / warehouse / SQL
+A01 met / met / met
+A02 met / met / met
+A03 not_met / met / met
+A04 not_met / met / met
+A05 met / met / met
+A06 met / unclear / met
+A07 met / met / met
+A08 met / met / met
+A09 met / met / met
+A10 met / met / met
+A11 met / met / met
+A12 met / met / met
+A13 met / met / met
+A14 met / met / met
+A15 met / met / met
+A16 met / met / met
+A17 met / met / met
+A18 met / unclear / met
+A19 met / unclear / met
+A20 not_met / met / met
+A21 met / met / met
+A22 met / unclear / met
+A23 met / met / met
+A24 met / met / met
+A25 met / met / met
+A26 met / met / met
+A27 met / met / met
+A28 met / met / met
+A29 not_met / met / met
+A30 not_met / met / met
+A31 met / met / met
+A32 met / met / met
+A33 met / met / met
+A34 met / met / met
+A35 met / met / met
+A36 met / met / met
+A37 met / unclear / met
+A38 met / met / met
+A39 met / unclear / met
+A40 met / met / met

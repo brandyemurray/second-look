@@ -36,7 +36,7 @@ Years are the time spent in relevant jobs. Gaps are never measured, shown or sco
 |---|---|---|
 | AI misses real experience | Applicant gets a question | Too many questions wear people out |
 | AI invents a quote | Quote check rejects it | None known |
-| AI picks a real quote that doesn't prove the point | Quote is shown to the recruiter | **No automatic check** |
+| AI picks a real quote that doesn't prove the point | Quote is shown to the recruiter. **This happened:** Claude credited 3 analysts with pipeline work | **No automatic check.** Next to try: when Claude says yes and the pattern reader isn't sure, ask |
 | Resume tells the AI to rank it first | Known phrasings are removed and flagged | New phrasings can get through. The quote check still applies |
 | Applicant doesn't answer | Stays in "Can't tell yet" | Needs a deadline and a person to look |
 | Applicant exaggerates | Marked as their own claim, to confirm in the interview | Can't be detected here |
