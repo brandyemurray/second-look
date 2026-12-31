@@ -1,0 +1,21 @@
+{
+  "title": "Senior Data Engineer",
+  "employer": "Larkspur Health (fictional)",
+  "summary": "Build and run the data pipelines behind patient scheduling, claims and reporting.",
+  "top_threshold": 3,
+  "requirements": [
+    {"id": "M1", "level": "must", "kind": "years", "minimum_years": 3, "label": "3+ years building data pipelines",
+     "question": "Have you built or run data pipelines (moving data between systems on a schedule)? For about how many years, and in which jobs?"},
+    {"id": "M2", "level": "must", "kind": "skill", "proof": "work", "label": "Has used a cloud data warehouse at work",
+     "question": "Have you used a cloud data warehouse at work, such as Snowflake, BigQuery, Redshift or Databricks? Which one, and what for?"},
+    {"id": "M3", "level": "must", "kind": "skill", "proof": "any", "label": "Writes SQL",
+     "question": "Do you write SQL? Tell us about one query or job you wrote."},
+    {"id": "M4", "level": "must", "kind": "form", "field": "work_authorized", "label": "Authorized to work in the US",
+     "question": "Are you authorized to work in the US?"},
+    {"id": "N1", "level": "nice", "kind": "skill", "proof": "any", "label": "dbt or a similar transformation tool"},
+    {"id": "N2", "level": "nice", "kind": "skill", "proof": "work", "label": "Healthcare data"},
+    {"id": "N3", "level": "nice", "kind": "skill", "proof": "any", "label": "A scheduler such as Airflow or Dagster"},
+    {"id": "N4", "level": "nice", "kind": "skill", "proof": "work", "label": "Has mentored or trained others"},
+    {"id": "N5", "level": "nice", "kind": "skill", "proof": "any", "label": "Python"}
+  ]
+}

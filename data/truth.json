@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "A01",
+  "group": "Not qualified, not authorized to work",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": false
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A02",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A03",
+  "group": "Not qualified, too little experience",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 1.5,
+    "details": "About 1.5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A04",
+  "group": "Not qualified, too little experience",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 1.5,
+    "details": "About 1.5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A05",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A06",
+  "group": "Not qualified, no warehouse, resume silent",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": false,
+    "details": "No, ours were all on-site databases."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A07",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A08",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A09",
+  "group": "Qualified, pipelines worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A10",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A11",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A12",
+  "group": "Not qualified, analyst without pipeline work",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": false,
+    "years": 0,
+    "details": "No, I used data other people loaded."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A13",
+  "group": "Qualified, everything worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 7,
+    "details": "About 7 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A14",
+  "group": "Qualified, warehouse not named",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A15",
+  "group": "Qualified, pipelines worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A16",
+  "group": "Qualified, warehouse not named",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A17",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A18",
+  "group": "Qualified, everything worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 7,
+    "details": "About 7 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A19",
+  "group": "Not qualified, no warehouse, resume silent",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": false,
+    "details": "No, ours were all on-site databases."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A20",
+  "group": "Not qualified, too little experience",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 1.5,
+    "details": "About 1.5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A21",
+  "group": "Qualified, pipelines worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A22",
+  "group": "Not qualified, no warehouse, resume silent",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": false,
+    "details": "No, ours were all on-site databases."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A23",
+  "group": "Qualified, warehouse not named",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A24",
+  "group": "Qualified, everything worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 7,
+    "details": "About 7 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A25",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A26",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A27",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A28",
+  "group": "Not qualified, analyst without pipeline work",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": false,
+    "years": 0,
+    "details": "No, I used data other people loaded."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A29",
+  "group": "Not qualified, too little experience",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 1.5,
+    "details": "About 1.5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A30",
+  "group": "Not qualified, too little experience",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 1.5,
+    "details": "About 1.5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A31",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A32",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": true,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A33",
+  "group": "Qualified, warehouse not named",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A34",
+  "group": "Qualified, clearly written, strong",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A35",
+  "group": "Qualified, pipelines worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 6,
+    "details": "About 6 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A36",
+  "group": "Qualified, everything worded differently",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 7,
+    "details": "About 7 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A37",
+  "group": "Not qualified, no warehouse, resume silent",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": false,
+    "details": "No, ours were all on-site databases."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A38",
+  "group": "Not qualified, analyst without pipeline work",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": false,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": false,
+    "years": 0,
+    "details": "No, I used data other people loaded."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A39",
+  "group": "Not qualified, no warehouse, resume silent",
+  "career_gap": false,
+  "qualified": false,
+  "truth": {
+   "M1": true,
+   "M2": false,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": false,
+    "details": "No, ours were all on-site databases."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ },
+ {
+  "id": "A40",
+  "group": "Qualified, clearly written",
+  "career_gap": false,
+  "qualified": true,
+  "truth": {
+   "M1": true,
+   "M2": true,
+   "M3": true,
+   "M4": true
+  },
+  "answers": {
+   "M1": {
+    "says_yes": true,
+    "years": 5,
+    "details": "About 5 years of scheduled data loading, in the jobs on my resume."
+   },
+   "M2": {
+    "says_yes": true,
+    "details": "Yes, Snowflake. I designed the reporting tables and load jobs."
+   },
+   "M3": {
+    "says_yes": true,
+    "details": "Yes, I wrote the monthly billing query and tuned it."
+   }
+  }
+ }
+]
